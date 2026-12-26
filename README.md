@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Amitabh Roy 👋
 
-<!--
-**ar-amitabh/ar-amitabh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Arch graduate and urban planning / environmental design researcher from Bangladesh.
 
-Here are some ideas to get you started:
+## 🔭 Currently building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[IELTS Band Booster BD](https://github.com/ar-amitabh/IELTS-Band-Booster-BD)** — a free, open-source IELTS study toolkit for students in Bangladesh and everywhere.
+
+- 🚀 Live demo: https://ar-amitabh.github.io/IELTS-Band-Booster-BD/
+- 💻 Repository: https://github.com/ar-amitabh/IELTS-Band-Booster-BD
+
+## 🌱 Interests
+
+- Healthy, climate-adaptive, biophilic cities
+- GIS and data
+- Education tools
+
+## 🌐 Website
+
+[amitabhroy.bd](https://amitabhroy.bd)
+
+## 🤝 Contributing
+
+Contributions are welcome! Please look for **good first issues** in my repositories — they are a great place to start.
