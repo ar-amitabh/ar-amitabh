@@ -1,6 +1,6 @@
 # Hi, I'm Amitabh Roy 👋
 
-B.Arch graduate and urban planning / environmental design researcher from Bangladesh.
+Architectural Designer | Urban Planning Researcher from Dinajpur, Bangladesh. B.Arch, HSTU (2021).
 
 ## 🔭 Currently building
 
@@ -17,7 +17,7 @@ B.Arch graduate and urban planning / environmental design researcher from Bangla
 
 ## 🌐 Website
 
-[amitabhroy.bd](https://amitabhroy.bd)
+[amitabhroy.bd](https://amitabhroy.bd) · [LinkedIn](https://linkedin.com/in/aramitabh) · [ORCID](https://orcid.org/0009-0004-6847-0225) · [ResearchGate](https://www.researchgate.net/profile/Amitabh-Chondro-Roy) · [Academia.edu](https://independent.academia.edu/AmitabhROy11) · [Behance](https://www.behance.net/aramitabh)
 
 ## 🤝 Contributing
 
